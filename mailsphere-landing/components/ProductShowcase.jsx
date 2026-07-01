@@ -1,9 +1,9 @@
 import { motion } from "framer-motion";
 import {
   LayoutDashboard,
-  PenSquare,
-  BarChart3,
-  Globe2,
+  // PenSquare,
+  // BarChart3,
+  // Globe2,
 } from "lucide-react";
 
 // Replace these later with your real screenshots
