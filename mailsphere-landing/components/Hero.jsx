@@ -60,7 +60,7 @@ export default function Hero() {
 
             <p className="mt-8 text-xl leading-9 text-slate-600 max-w-xl">
 
-              MailSphere helps businesses, creators, startups and agencies
+              MailSphere helps small businesses, creators, startups and agencies
               send customer updates, newsletters, product launches,
               announcements and personalized bulk emails — all from one
               modern dashboard.
@@ -168,13 +168,13 @@ export default function Hero() {
                   <Stat
                     icon={<Mail size={20} />}
                     title="Emails Sent"
-                    value="12,548"
+                    value="248"
                   />
 
                   <Stat
                     icon={<Users size={20} />}
                     title="Recipients"
-                    value="2,430"
+                    value="130"
                   />
 
                   <Stat

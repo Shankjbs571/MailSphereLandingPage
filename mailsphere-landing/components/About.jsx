@@ -57,7 +57,7 @@ export default function About() {
 
           <h2 className="mt-6 text-4xl lg:text-5xl font-bold tracking-tight text-slate-900">
 
-            Built for Businesses,
+            Built for small Businesses,
             <br />
 
             Creators and Growing Teams.
