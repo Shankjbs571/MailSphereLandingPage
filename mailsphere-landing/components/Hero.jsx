@@ -168,13 +168,13 @@ export default function Hero() {
                   <Stat
                     icon={<Mail size={20} />}
                     title="Emails Sent"
-                    value="248"
+                    value="12,548"
                   />
 
                   <Stat
                     icon={<Users size={20} />}
                     title="Recipients"
-                    value="130"
+                    value="2,430"
                   />
 
                   <Stat
